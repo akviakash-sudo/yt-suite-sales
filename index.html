@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI YouTube Automation Suite</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0a0a0f; color: #e0e0e0; line-height: 1.6; }
+  .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+  .hero { text-align: center; padding: 80px 0 60px; }
+  .hero h1 { font-size: 3em; background: linear-gradient(135deg, #ff6b6b, #ffd93d); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 20px; }
+  .hero p { font-size: 1.2em; color: #888; max-width: 600px; margin: 0 auto; }
+  .badge { display: inline-block; background: #1a1a2e; border: 1px solid #333; padding: 8px 20px; border-radius: 20px; font-size: 0.9em; color: #ffd93d; margin-bottom: 20px; }
+  .price { font-size: 2.5em; font-weight: bold; color: #fff; }
+  .price span { font-size: 0.5em; color: #888; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 60px 0; }
+  .feature { background: #12121a; border: 1px solid #1e1e2e; padding: 30px; border-radius: 12px; }
+  .feature h3 { color: #ffd93d; margin-bottom: 10px; }
+  .feature p { color: #888; font-size: 0.95em; }
+  .workflow-diagram { background: #12121a; border: 1px solid #1e1e2e; border-radius: 12px; padding: 40px; margin: 40px 0; }
+  .workflow-diagram h2 { margin-bottom: 20px; color: #ffd93d; }
+  .step { display: flex; align-items: center; gap: 15px; padding: 12px 0; border-bottom: 1px solid #1e1e2e; }
+  .step:last-child { border-bottom: none; }
+  .step-num { width: 32px; height: 32px; background: #ffd93d; color: #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.9em; flex-shrink: 0; }
+  .step-arrow { color: #444; font-size: 1.2em; }
+  .cta { text-align: center; padding: 60px 0; }
+  .btn { display: inline-block; background: linear-gradient(135deg, #ff6b6b, #ffd93d); color: #000; padding: 16px 48px; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 1.2em; transition: transform 0.2s; }
+  .btn:hover { transform: scale(1.05); }
+  .price-box { background: #12121a; border: 1px solid #1e1e2e; border-radius: 12px; padding: 40px; text-align: center; max-width: 400px; margin: 40px auto; }
+  .price-box .price { font-size: 3em; }
+  .price-box ul { list-style: none; margin: 20px 0; }
+  .price-box ul li { padding: 8px 0; border-bottom: 1px solid #1e1e2e; color: #aaa; }
+  .price-box ul li:before { content: '✓ '; color: #4ade80; font-weight: bold; margin-right: 8px; }
+  .footer { text-align: center; padding: 40px 0; color: #555; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="hero">
+    <div class="badge">Ready-to-Deploy n8n Workflow</div>
+    <h1>AI YouTube Automation Suite</h1>
+    <p>Fully automated AI-powered YouTube pipeline — trend research, script writing, quality control, and publishing. Runs on your own infrastructure. No monthly fees.</p>
+  </div>
+
+  <div class="price-box">
+    <div class="price">$47 <span>one-time</span></div>
+    <ul>
+      <li>2 production-ready n8n workflows</li>
+      <li>Multi-agent AI pipeline (Manager → Writer → QA → CEO)</li>
+      <li>AI Versus video generator (Creatomate)</li>
+      <li>Termux AI Assistant with memory</li>
+      <li>Setup guide + deployment script</li>
+      <li>Works with Ollama (local, API-free)</li>
+    </ul>
+    <a href="#buy" class="btn">Buy Now — $47</a>
+  </div>
+
+  <div class="workflow-diagram">
+    <h2>How It Works</h2>
+    <div class="step"><span class="step-num">1</span> Schedule triggers daily</div>
+    <div class="step-arrow">↓</div>
+    <div class="step"><span class="step-num">2</span> Fetch YouTube trending data</div>
+    <div class="step-arrow">↓</div>
+    <div class="step"><span class="step-num">3</span> AI Trend Analysis Agent</div>
+    <div class="step-arrow">↓</div>
+    <div class="step"><span class="step-num">4</span> Manager Agent decides content strategy</div>
+    <div class="step-arrow">↓</div>
+    <div class="step"><span class="step-num">5</span> Script Writer creates video script</div>
+    <div class="step-arrow">↓</div>
+    <div class="step"><span class="step-num">6</span> QA Agent reviews for quality</div>
+    <div class="step-arrow">↓</div>
+    <div class="step"><span class="step-num">7</span> CEO Agent approves or rejects</div>
+    <div class="step-arrow">↓</div>
+    <div class="step"><span class="step-num">8</span> Save report + trigger publishing</div>
+  </div>
+
+  <div class="features">
+    <div class="feature">
+      <h3>Multi-Agent Pipeline</h3>
+      <p>5 specialized AI agents working together — trend analyst, manager, writer, QA, CEO. Each with distinct roles and checks.</p>
+    </div>
+    <div class="feature">
+      <h3>100% Local & Private</h3>
+      <p>Runs on your own server with Ollama. No API keys needed, no data sent to third parties, no monthly subscription.</p>
+    </div>
+    <div class="feature">
+      <h3>AI Versus Generator</h3>
+      <p>Bonus workflow: generates viral comparison videos with Creatomate — pick characters, auto-render, multi-platform upload.</p>
+    </div>
+    <div class="feature">
+      <h3>Termux AI Assistant</h3>
+      <p>Included Android assistant with chat interface, memory, shell access, and n8n integration. Talk to your pipeline naturally.</p>
+    </div>
+    <div class="feature">
+      <h3>Ready to Deploy</h3>
+      <p>Import JSON directly into n8n, configure your Ollama endpoint, and it runs. Full setup guide included.</p>
+    </div>
+    <div class="feature">
+      <h3>One-Time Payment</h3>
+      <p>No monthly fees, no SaaS lock-in. You own everything forever. Free updates via email.</p>
+    </div>
+  </div>
+
+  <div class="cta" id="buy">
+    <h2 style="margin-bottom: 20px; color: #ffd93d;">Get Instant Access</h2>
+    <p style="margin-bottom: 30px; color: #888;">Download includes: 2 workflow JSONs, AI assistant script, setup guide, deployment script</p>
+    
+    <div style="background: #1a1a2e; border: 1px solid #333; border-radius: 12px; padding: 30px; max-width: 500px; margin: 0 auto 30px;">
+      <h3 style="color: #4ade80; margin-bottom: 15px;">Auto-Delivery — How It Works</h3>
+      <div class="step"><span class="step-num">1</span> Pay ₹3,999 / $47 via UPI</div>
+      <p style="color: #888; font-size: 0.9em; margin: 5px 0 15px 40px;">UPI ID: <strong style="color: #fff;">akvi.akash@upi</strong></p>
+      <div class="step"><span class="step-num">2</span> Send email to <strong>akvi.akash@gmail.com</strong></div>
+      <p style="color: #888; font-size: 0.9em; margin: 5px 0 15px 40px;">Subject: <strong style="color: #fff;">Purchase - AI Suite</strong><br>Include your UPI transaction ID and email</p>
+      <div class="step"><span class="step-num">3</span> Receive download link automatically</div>
+      <p style="color: #888; font-size: 0.9em; margin: 5px 0 0 40px;">Sent to your email within 1 minute</p>
+    </div>
+    
+    <a href="mailto:akvi.akash@gmail.com?subject=Purchase%20-%20AI%20YouTube%20Automation%20Suite&body=Hi%2C%20I%27ve%20paid%20via%20UPI.%20My%20transaction%20ID%20is%3A%20%5BYOUR_TXN_ID%5D%0A%0AMy%20email%20for%20delivery%3A%20%5BYOUR_EMAIL%5D" class="btn">Buy Now — $47</a>
+    <p style="margin-top: 15px; font-size: 0.85em; color: #555;">Pay after receiving. Auto-delivery via email bot.</p>
+  </div>
+
+  <div class="footer">
+    <p>AI YouTube Automation Suite &copy; 2026. All rights reserved.</p>
+  </div>
+</div>
+</body>
+</html>
